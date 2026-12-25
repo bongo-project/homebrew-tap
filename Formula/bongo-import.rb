@@ -3,33 +3,33 @@ class BongoImport < Formula
   desc "Import email, contacts and calendars into a Bongo mail server"
   homepage "https://bongo-project.org"
   license "AGPL-3.0-only"
-  version "0.22.1"
+  version "0.23.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/bongo-project/bongo/releases/download/v0.22.1/bongo-import_v0.22.1_darwin_arm64.zip"
-      sha256 "9b363e23fce7d990d9090a42a27595c0563d48f3d77dc4d98a83261bcaae6b73"
+      url "https://github.com/bongo-project/bongo/releases/download/v0.23.0/bongo-import_v0.23.0_darwin_arm64.zip"
+      sha256 "1a8cf4943c0c6e1ded39310ea1593fb32de45bbee970c0f5707ec1f793504d46"
     end
   end
 
   on_macos do
     on_intel do
-      url "https://github.com/bongo-project/bongo/releases/download/v0.22.1/bongo-import_v0.22.1_darwin_amd64.zip"
-      sha256 "ce2ffa24a67577420fe6bffd5d985e4dadf863ee1587c053545cd1f80902485f"
+      url "https://github.com/bongo-project/bongo/releases/download/v0.23.0/bongo-import_v0.23.0_darwin_amd64.zip"
+      sha256 "e6db337f291614cdd2994753bc99efdec822fc2113d46a570379f82d004d46fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bongo-project/bongo/releases/download/v0.22.1/bongo-import_v0.22.1_linux_arm64.zip"
-      sha256 "4089df4f323442241924f4adab9ad509fbf6b7301d502f4c94cc2cd6da47b3f7"
+      url "https://github.com/bongo-project/bongo/releases/download/v0.23.0/bongo-import_v0.23.0_linux_arm64.zip"
+      sha256 "f673d1759088e175cfc37e4a165330ff8eee27f5b9191205a693dc1b0b262b0e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bongo-project/bongo/releases/download/v0.22.1/bongo-import_v0.22.1_linux_amd64.zip"
-      sha256 "09b829f885c224aeda06b96ad470a59af0011ddfbf2ae377ad1a19af4947f71c"
+      url "https://github.com/bongo-project/bongo/releases/download/v0.23.0/bongo-import_v0.23.0_linux_amd64.zip"
+      sha256 "cc2bd37494fc37c14b9be44ba39cf9dd0fba50f955e05c6bbeef79bf14222269"
     end
   end
 
